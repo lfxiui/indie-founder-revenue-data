@@ -2,25 +2,31 @@
 
 Every business and every revenue figure from [BizGut](https://bizgut.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
 
-**18 founders, 237 businesses, 597 figures.** Last updated 2026-12-01.
+**24 founders, 272 businesses, 705 figures.** Last updated 2026-12-01.
 
+- [Adam Wathan](https://bizgut.com/founders/adam-wathan/) ([@adamwathan](https://x.com/adamwathan))
 - [AJ](https://bizgut.com/founders/ajlkn/) ([@ajlkn](https://x.com/ajlkn))
 - [Arvid Kahl](https://bizgut.com/founders/arvid-kahl/) ([@arvidkahl](https://x.com/arvidkahl))
+- [Ben Senescu](https://bizgut.com/founders/ben-senescu/) ([@bensenescu](https://x.com/bensenescu))
 - [Chunxiang](https://bizgut.com/founders/chunxiang/) ([@chunxiangai](https://x.com/chunxiangai))
 - [Damon Chen](https://bizgut.com/founders/damon-chen/) ([@damonchen](https://x.com/damonchen))
 - [Daniel Nguyen](https://bizgut.com/founders/daniel-nguyen/) ([@daniel_nguyenx](https://x.com/daniel_nguyenx))
 - [Danny Postma](https://bizgut.com/founders/danny-postma/) ([@dannypostma](https://x.com/dannypostma))
 - [Eric Smith](https://bizgut.com/founders/eric-smith/) ([@ericsmith1302](https://x.com/ericsmith1302))
+- [Jack Friks](https://bizgut.com/founders/jack-friks/) ([@jackfriks](https://x.com/jackfriks))
 - [Jon Yongfook](https://bizgut.com/founders/jon-yongfook/) ([@yongfook](https://x.com/yongfook))
 - [Josh Pigford](https://bizgut.com/founders/josh-pigford/) ([@Shpigford](https://x.com/Shpigford))
 - [Kitze](https://bizgut.com/founders/kitze/) ([@thekitze](https://x.com/thekitze))
+- [Lucas Martinic](https://bizgut.com/founders/lucas-martinic/) ([@lucas_martinic](https://x.com/lucas_martinic))
 - [Marc Lou](https://bizgut.com/founders/marc-lou/) ([@marclou](https://x.com/marclou))
 - [Nevo David](https://bizgut.com/founders/nevo-david/) ([@wickedguro](https://x.com/wickedguro))
+- [Pat Walls](https://bizgut.com/founders/pat-walls/) ([@thepatwalls](https://x.com/thepatwalls))
 - [Pieter Levels](https://bizgut.com/founders/pieter-levels/) ([@levelsio](https://x.com/levelsio))
 - [Rohan Gilkes](https://bizgut.com/founders/rohan-gilkes/) ([@rohangilkes](https://x.com/rohangilkes))
 - [Thibault (Tibo) Louis-Lucas](https://bizgut.com/founders/tibo/) ([@tibo_maker](https://x.com/tibo_maker))
 - [Tony Dinh](https://bizgut.com/founders/tony-dinh/) ([@tdinh_me](https://x.com/tdinh_me))
 - [TualatriX](https://bizgut.com/founders/tualatrix/) ([@tualatrix](https://x.com/tualatrix))
+- [Yasser Elsaid](https://bizgut.com/founders/yasser-elsaid/) ([@yasser_elsaid_](https://x.com/yasser_elsaid_))
 - [Yihui](https://bizgut.com/founders/yihui/) ([@yihui_indie](https://x.com/yihui_indie))
 
 Browse the same data as a table: https://bizgut.com/data/
