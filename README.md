@@ -2,12 +2,13 @@
 
 Every business and every revenue figure from [BizGut](https://bizgut.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
 
-**24 founders, 272 businesses, 705 figures.** Last updated 2026-12-01.
+**26 founders, 278 businesses, 723 figures.** Last updated 2026-12-01.
 
 - [Adam Wathan](https://bizgut.com/founders/adam-wathan/) ([@adamwathan](https://x.com/adamwathan))
 - [AJ](https://bizgut.com/founders/ajlkn/) ([@ajlkn](https://x.com/ajlkn))
 - [Arvid Kahl](https://bizgut.com/founders/arvid-kahl/) ([@arvidkahl](https://x.com/arvidkahl))
 - [Ben Senescu](https://bizgut.com/founders/ben-senescu/) ([@bensenescu](https://x.com/bensenescu))
+- [Blake Ryan](https://bizgut.com/founders/blake-ryan/) ([@blakefakhoury](https://x.com/blakefakhoury))
 - [Chunxiang](https://bizgut.com/founders/chunxiang/) ([@chunxiangai](https://x.com/chunxiangai))
 - [Damon Chen](https://bizgut.com/founders/damon-chen/) ([@damonchen](https://x.com/damonchen))
 - [Daniel Nguyen](https://bizgut.com/founders/daniel-nguyen/) ([@daniel_nguyenx](https://x.com/daniel_nguyenx))
@@ -23,6 +24,7 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Pat Walls](https://bizgut.com/founders/pat-walls/) ([@thepatwalls](https://x.com/thepatwalls))
 - [Pieter Levels](https://bizgut.com/founders/pieter-levels/) ([@levelsio](https://x.com/levelsio))
 - [Rohan Gilkes](https://bizgut.com/founders/rohan-gilkes/) ([@rohangilkes](https://x.com/rohangilkes))
+- [Simon Turkovič](https://bizgut.com/founders/simon-turkovic/) ([@simon_turkovic](https://x.com/simon_turkovic))
 - [Thibault (Tibo) Louis-Lucas](https://bizgut.com/founders/tibo/) ([@tibo_maker](https://x.com/tibo_maker))
 - [Tony Dinh](https://bizgut.com/founders/tony-dinh/) ([@tdinh_me](https://x.com/tdinh_me))
 - [TualatriX](https://bizgut.com/founders/tualatrix/) ([@tualatrix](https://x.com/tualatrix))
