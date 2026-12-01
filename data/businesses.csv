@@ -1,84 +1,238 @@
 founder,founder_x_handle,business,status,status_label,model,started,ended,key_value,key_unit,key_when,key_evidence,key_source_url,bizgut_page
-Pieter Levels,levelsio,Photo AI,active,Active,Subscription,2023-02,,$68K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.usefulmint.com/founders/pieter-levels/photo-ai/
-Pieter Levels,levelsio,Interior AI,active,Active,Subscription,2022,,$23K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.usefulmint.com/founders/pieter-levels/interior-ai/
-Pieter Levels,levelsio,Remote OK,active,Active,Mixed,2015-02,,$29K,/mo (one-day rate),Sep 2024,founder,https://x.com/levelsio/status/1837707857372106992,https://bizgut.usefulmint.com/founders/pieter-levels/remote-ok/
-Pieter Levels,levelsio,Nomads.com (formerly Nomad List),active,Active,Mixed,2014-07,,$7K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.usefulmint.com/founders/pieter-levels/nomads-com/
-Pieter Levels,levelsio,MAKE (book on bootstrapping),active,Active,One-time,2018-03,,"$4,658","book revenue, month",Aug 2026,founder,https://x.com/levelsio/status/2088427441169584258,https://bizgut.usefulmint.com/founders/pieter-levels/make-book/
-Pieter Levels,levelsio,Vibe Jam,active,Active,Sponsorship,2025-03,,$44K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.usefulmint.com/founders/pieter-levels/vibe-jam/
-Pieter Levels,levelsio,fly.pieter.com,active,Active,Sponsorship,2025-02,,$1M,ARR (claimed),Mar 2025,founder,https://levels.io/fly-pieter-com-vibecoded-flight-simulator,https://bizgut.usefulmint.com/founders/pieter-levels/fly-pieter-com/
-Pieter Levels,levelsio,Applicant AI,active,Active,Unknown,,,$1K,/mo (one-day rate),Sep 2024,founder,https://x.com/levelsio/status/1837707857372106992,https://bizgut.usefulmint.com/founders/pieter-levels/applicant-ai/
-Pieter Levels,levelsio,levelsio.com merch,active,Active,One-time,2024,,$773,"merch revenue, month",Aug 2026,founder,https://x.com/levelsio/status/2088427441169584258,https://bizgut.usefulmint.com/founders/pieter-levels/levelsio-merch/
-Pieter Levels,levelsio,Go Fucking Do It,unclear,Unconfirmed,Unknown,2014-04,,,,,,,https://bizgut.usefulmint.com/founders/pieter-levels/go-fucking-do-it/
-Pieter Levels,levelsio,Avatar AI (avatarai.me),ended,Became Photo AI,One-time,2022-10,2023,$100K,sales in first 10 days,Nov 2022,founder,https://x.com/levelsio/status/1589737798244118528,https://bizgut.usefulmint.com/founders/pieter-levels/avatar-ai/
-Pieter Levels,levelsio,Rebase (rebase.co),ended,Closed,Services,2021-11,2024,,,,,,https://bizgut.usefulmint.com/founders/pieter-levels/rebase/
-Pieter Levels,levelsio,Drum & Bass & Dubstep Merch,ended,Ended,One-time,2010-06,2010,"$1,876",total,2010,founder,https://levels.io/projects/,https://bizgut.usefulmint.com/founders/pieter-levels/drum-and-bass-merch/
-Pieter Levels,levelsio,Infinite Slop,ended,Closed,Sponsorship,2026-08,2026,,,,,,https://bizgut.usefulmint.com/founders/pieter-levels/infinite-slop/
-Marc Lou,marclou,ShipFast,active,Active,One-time,2023-08,,$548,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/shipfast,https://bizgut.usefulmint.com/founders/marc-lou/shipfast/
-Marc Lou,marclou,DataFast,active,Active,Subscription,2024-10,,$27.4K,MRR,Nov 2026,verified,https://trustmrr.com/startup/datafast,https://bizgut.usefulmint.com/founders/marc-lou/datafast/
-Marc Lou,marclou,TrustMRR,active,Active,Mixed,2025-10,,$35.5K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/trustmrr,https://bizgut.usefulmint.com/founders/marc-lou/trustmrr/
-Marc Lou,marclou,CodeFast,active,Active,Course,2024-11,,$2.8K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/codefast,https://bizgut.usefulmint.com/founders/marc-lou/codefast/
-Marc Lou,marclou,Ship or Die,active,Active,One-time,2026-05,,$1.6K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/ship-or-die,https://bizgut.usefulmint.com/founders/marc-lou/ship-or-die/
-Marc Lou,marclou,MailCheap,active,Active,Subscription,2026-10,,$3.1K,MRR,Nov 2026,verified,https://trustmrr.com/startup/mailcheap,https://bizgut.usefulmint.com/founders/marc-lou/mailcheap/
-Marc Lou,marclou,Indie Page,active,Active,One-time,2023-06,,$255,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/indie-page/
-Marc Lou,marclou,Zenvoice,active,Active,One-time,2024-03,,$187,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/zenvoice/
-Marc Lou,marclou,ByeDispute,active,Active,Credits,2023-11,,$48,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/byedispute/
-Marc Lou,marclou,Stalkr,active,Active,Subscription,2026-08,,$174,MRR,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/stalkr/
-Marc Lou,marclou,Habits Garden,active,Active,Mixed,2022-03,,$39,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/habits-garden/
-Marc Lou,marclou,LaunchViral,active,Active,Course,,,$0,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/launchviral/
-Marc Lou,marclou,SuperShrimp,active,Active,One-time,2025,,$51,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/supershrimp/
-Marc Lou,marclou,WorkbookPDF,active,Active,One-time,,,$19,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/workbookpdf/
-Marc Lou,marclou,PoopUp,active,Active,One-time,,,$9,in one month,Oct 2026,founder,https://marclou.com/tweets/i-made-107-142-in-october-2026,https://bizgut.usefulmint.com/founders/marc-lou/poopup/
-Marc Lou,marclou,MakeLanding (formerly LandingAI),sold,Sold,Mixed,2023-04,2023-11,"$35,000",sale price,Nov 2023,founder,https://marclou.com/tweets/i-sold-makelanding-for-35-000-my-3rd-acquisition-this-year,https://bizgut.usefulmint.com/founders/marc-lou/makelanding/
-Marc Lou,marclou,GameWidget,sold,Sold,Unknown,,2023,"$4,300",sale price,Jan 2023,founder,https://marclou.com/tweets/i-sold-my-startup-for-4-300-after-reaching-80-mrr,https://bizgut.usefulmint.com/founders/marc-lou/gamewidget/
-Marc Lou,marclou,BioAge,ended,Ended,One-time,2025,,$0,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.usefulmint.com/founders/marc-lou/bioage/
-Marc Lou,marclou,Sponsor My Body (HYROX race sponsorship),ended,Race completed,Sponsorship,2026-09,2026-09,$116K,all-time,Nov 2026,verified,https://trustmrr.com/startup/marclou-1,https://bizgut.usefulmint.com/founders/marc-lou/sponsor-my-body/
-Marc Lou,marclou,VirallyBot,ended,Shut down,Subscription,2018,,$68K,"all-time, Stripe",Nov 2026,verified,https://trustmrr.com/startup/virallybot,https://bizgut.usefulmint.com/founders/marc-lou/virallybot/
-Damon Chen,damonchen,Testimonial.to,active,Active,Subscription,2020-12,,$109K,MRR,Nov 2025,official,https://profile.stripe.com/@testimonial/m/RwNwxLnW,https://bizgut.usefulmint.com/founders/damon-chen/testimonial/
-Damon Chen,damonchen,PDF.ai (formerly Looseleaf.ai),active,Active,Subscription,2023-05,,$336K,ARR,Apr 2025,founder,https://x.com/damonchen/status/1909313306218901876,https://bizgut.usefulmint.com/founders/damon-chen/pdf-ai/
-Damon Chen,damonchen,PDFgen.com,active,Active,Credits,,,$29,/mo Starter,Nov 2026,official,https://pdfgen.com/pricing,https://bizgut.usefulmint.com/founders/damon-chen/pdfgen/
-Damon Chen,damonchen,StreetInterview.ai,active,Active,Credits,2025-09,,$10,/20 credits,Nov 2026,official,https://streetinterview.ai/pricing,https://bizgut.usefulmint.com/founders/damon-chen/streetinterview-ai/
-Damon Chen,damonchen,Chat.sh,active,Active,Subscription,2026-09,,$9,/mo entry,Nov 2026,official,https://chat.sh/,https://bizgut.usefulmint.com/founders/damon-chen/chat-sh/
-Damon Chen,damonchen,Docsium,active,Active,Subscription,2023-04,,$833,MRR,Jul 2024,founder,https://x.com/damengchen/status/1810381540679102926,https://bizgut.usefulmint.com/founders/damon-chen/docsium/
-Damon Chen,damonchen,QuickyAI,active,Active,One-time,2023-06,,$1.4K,"in 2 months, pre-sale",Jun 2023,founder,https://www.linkedin.com/posts/damengchen_i-acquired-quickyaicom-as-my-3rd-acquisition-activity-7077706535212118016-cT1_,https://bizgut.usefulmint.com/founders/damon-chen/quickyai/
-Damon Chen,damonchen,Mailcheep,active,Active,One-time,2026-01,,$99,one-time,Nov 2026,official,https://mailcheep.com/,https://bizgut.usefulmint.com/founders/damon-chen/mailcheep/
-Damon Chen,damonchen,Embed.so,active,Active,Subscription,,,,,,,,https://bizgut.usefulmint.com/founders/damon-chen/embed-so/
-Damon Chen,damonchen,Supportman,sold,Sold,Subscription,2021-06,2024-11,$27K,purchase price,Jun 2021,founder,https://threadreaderapp.com/thread/1408088057140547592.html,https://bizgut.usefulmint.com/founders/damon-chen/supportman/
-Damon Chen,damonchen,Gotcha.video,unclear,Unconfirmed,Unknown,2026-05,,,,,,,https://bizgut.usefulmint.com/founders/damon-chen/gotcha-video/
-Damon Chen,damonchen,Channel.so,unclear,Unconfirmed,Mixed,,,,,,,,https://bizgut.usefulmint.com/founders/damon-chen/channel-so/
-Damon Chen,damonchen,Backlogs.co,ended,Historical,Subscription,,,$1.99,total,2020,founder,https://x.com/damengchen/status/1344525420813697024,https://bizgut.usefulmint.com/founders/damon-chen/backlogs/
-Damon Chen,damonchen,Influenswer,ended,Historical,One-time,,,$0,total,2020,founder,https://x.com/damengchen/status/1344525420813697024,https://bizgut.usefulmint.com/founders/damon-chen/influenswer/
-Daniel Nguyen,daniel_nguyenx,BoltAI,active,Active,One-time,,,$500K+,revenue to date,Jan 2026,founder,https://github.com/longseespace/longseespace/commit/c482fb0d0d50d6878d577755b23d17621abe4208,https://bizgut.usefulmint.com/founders/daniel-nguyen/boltai/
-Daniel Nguyen,daniel_nguyenx,PDF Pals,active,Active,One-time,2023,,1000+,paid customers,Jan 2026,founder,https://github.com/longseespace/longseespace/commit/c482fb0d0d50d6878d577755b23d17621abe4208,https://bizgut.usefulmint.com/founders/daniel-nguyen/pdf-pals/
-Daniel Nguyen,daniel_nguyenx,KTool,active,Active,Mixed,2022,,$1.5K,MRR,Mar 2025,founder,https://www.indiehackers.com/post/tech/making-30k-mo-from-an-ai-product-with-a-perpetual-license-cRvgt7fySrr3M76MSVas,https://bizgut.usefulmint.com/founders/daniel-nguyen/ktool/
-Daniel Nguyen,daniel_nguyenx,StatusBoard,ended,Closed,Unknown,,,$25,"/mo, historical",Undated,founder,https://indiepa.ge/dan,https://bizgut.usefulmint.com/founders/daniel-nguyen/statusboard/
-Daniel Nguyen,daniel_nguyenx,WordPress consulting practice,ended,Closed,Services,,,$100K,revenue before closing,Undated,founder,https://newsletter.danielnguyen.me/p/sep-2024-interview-on-indie-hackers,https://bizgut.usefulmint.com/founders/daniel-nguyen/wordpress-consulting/
-Daniel Nguyen,daniel_nguyenx,WordPress themes and plugins,ended,Failed attempt,Unknown,,,,,,,,https://bizgut.usefulmint.com/founders/daniel-nguyen/wordpress-themes-and-plugins/
-Daniel Nguyen,daniel_nguyenx,Invision Power Board plugin (unnamed),ended,Historical,Unknown,,,,,,,,https://bizgut.usefulmint.com/founders/daniel-nguyen/invision-forum-plugin/
-Daniel Nguyen,daniel_nguyenx,AI freelance engagements,ended,Historical,Services,,,,,,,,https://bizgut.usefulmint.com/founders/daniel-nguyen/ai-freelance-work/
-Yihui,yihui_indie,Skillry,active,Active,Mixed,,,"$6,032",MRR,"Nov 19, 2026",verified,https://trustmrr.com/startup/skillry,https://bizgut.usefulmint.com/founders/yihui/skillry/
-Yihui,yihui_indie,BizPeel,active,Active,Subscription,2026-10,,"$1,187",MRR,"Nov 19, 2026",verified,https://trustmrr.com/startup/bizpeel,https://bizgut.usefulmint.com/founders/yihui/bizpeel/
-Yihui,yihui_indie,MkAnime,active,Active,Credits,,,$19.90,/mo entry,Nov 2026,official,https://mkanime.ai/pricing,https://bizgut.usefulmint.com/founders/yihui/mkanime/
-Yihui,yihui_indie,Happy AI Coding,active,Active,Course,,,"4,000+",learners claimed,Seen Nov 2026,founder,https://happyaicoding.com/#pricing,https://bizgut.usefulmint.com/founders/yihui/happy-ai-coding/
-Yihui,yihui_indie,Linggan Teleprompter / AI Teleprompter,active,Active,Subscription,,,$2.99,/week entry,Nov 2026,official,https://apps.apple.com/us/app/ai-teleprompter-voice-sync/id6749378913,https://bizgut.usefulmint.com/founders/yihui/linggan-teleprompter/
-Yihui,yihui_indie,Yihui creator sponsorships,active,Active,Sponsorship,,,"CNY 10,000",asking per integration,Nov 2026,official,https://yihui.dev/hire,https://bizgut.usefulmint.com/founders/yihui/creator-sponsorships/
-Yihui,yihui_indie,Learn AI Cut,active,Active,Course,,,CNY 49,course price,Nov 2026,official,https://learn-ai-cut.com/,https://bizgut.usefulmint.com/founders/yihui/learn-ai-cut/
-Yihui,yihui_indie,Private Venture,unclear,Undisclosed,Subscription,,,$878,MRR,"Nov 19, 2026",verified,https://trustmrr.com/startup/teatealand-ltd,https://bizgut.usefulmint.com/founders/yihui/private-venture/
-Yihui,yihui_indie,MakeAD,unclear,Linked experiment,Credits,,,$16.60,"/mo, billed yearly",Nov 2026,official,https://make-ad.com/pricing,https://bizgut.usefulmint.com/founders/yihui/makead/
-Yihui,yihui_indie,Xiaobaotong: 50 AI Side Hustles,unclear,Listed,One-time,2024-06,,773,purchased readers,Nov 2026,official,https://xiaobot.net/p/aisidejob50,https://bizgut.usefulmint.com/founders/yihui/xiaobaotong-column/
-Yihui,yihui_indie,Xiaobot: AI Product Observations and Indie Development Diary,unclear,Listed,Subscription,,,0,purchased readers,Nov 2026,official,https://xiaobot.net/p/ai-dev-dairy,https://bizgut.usefulmint.com/founders/yihui/xiaobot-developer-diary/
-Yihui,yihui_indie,TeaTeaLand travel assistant,unclear,Offer still listed,Services,2024-09,,US$130,revenue reported,From Sep 2024,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.usefulmint.com/founders/yihui/teatealand/
-Yihui,yihui_indie,MkBoard,ended,Open-sourced,Free,,2026-11,$0,required to run,Nov 2026,official,https://github.com/yihui-dev/mkboard.app/releases,https://bizgut.usefulmint.com/founders/yihui/mkboard/
-Yihui,yihui_indie,NuxtBase (Yihui's starter kit),ended,Historical,One-time,,,"CNY 8,000+","earnings reported, ~6 months",Feb 2025,founder,https://x.com/yihui_indie/status/1890949970704183618,https://bizgut.usefulmint.com/founders/yihui/nuxtbase/
-Yihui,yihui_indie,Bilibili demo-code sales,ended,Historical,One-time,,,"~CNY 2,000","earnings reported, ~6 months",Feb 2025,founder,https://x.com/yihui_indie/status/1890949970704183618,https://bizgut.usefulmint.com/founders/yihui/bilibili-demo-code/
-Yihui,yihui_indie,Side Hustle Directory (副业合集),ended,Historical,Unknown,2023-11,,"CNY 90,000",revenue reported,From Nov 2023,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.usefulmint.com/founders/yihui/side-hustle-directory/
-Yihui,yihui_indie,Xiaohong Travel Planner (小红旅计),ended,Ended,Subscription,2024-05,2024-09,CNY 600+,revenue reported,May–Sep 2024,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.usefulmint.com/founders/yihui/xiaohong-lvji/
-Yihui,yihui_indie,CryptoInsights (crypto alert tool),ended,Closed,Unknown,2023-10,2023-11,CNY 250,revenue reported,Oct–Nov 2023,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.usefulmint.com/founders/yihui/cryptoinsights/
-Chunxiang,chunxiangai,Laper,active,Active,Subscription,2025-12,,$48.9K,MRR,Nov 2026,verified,https://trustmrr.com/startup/laper,https://bizgut.usefulmint.com/founders/chunxiang/laper/
-Chunxiang,chunxiangai,纯想全栈 course and VibeCoding bootcamp,active,Active,Course,,,"¥3,280",full course,Nov 2026,official,https://chunxiang.space/purchase,https://bizgut.usefulmint.com/founders/chunxiang/chunxiang-course/
-Chunxiang,chunxiangai,Bellybook (胃之书),active,Active,Subscription,2024-04,,~$12K,per month,Sep 2024,third-party,https://mp.weixin.qq.com/s/u_HyO5oQEULxfughnddDVQ,https://bizgut.usefulmint.com/founders/chunxiang/bellybook/
-Chunxiang,chunxiangai,Project consulting membership (项目顾问会员),active,Active,Services,,,"¥49,800",6 months,Nov 2026,official,https://chunxiang.space/purchase,https://bizgut.usefulmint.com/founders/chunxiang/project-consulting/
-Chunxiang,chunxiangai,PocketFans (口袋粉丝),active,Active,Mixed,2025-07,,28,membership,Jul 2025,founder,https://x.com/chunxiangai/status/1941834495327690871,https://bizgut.usefulmint.com/founders/chunxiang/pocketfans/
-Chunxiang,chunxiangai,Zinner (阿奇),active,Active,Subscription,2026-11,,,,,,,https://bizgut.usefulmint.com/founders/chunxiang/zinner/
-Chunxiang,chunxiangai,Cromma (可爱信),active,Active,Credits,,,,,,,,https://bizgut.usefulmint.com/founders/chunxiang/cromma/
-Chunxiang,chunxiangai,CrommaCode,active,Active,Sponsorship,2026-11,,,,,,,https://bizgut.usefulmint.com/founders/chunxiang/crommacode/
-Chunxiang,chunxiangai,Stranger Alarm (陌生人闹钟),unclear,Unconfirmed,Subscription,2024-10,,"5,000",sign-ups in 4 days,Oct 2024,third-party,https://mp.weixin.qq.com/s/-0QVKl4zGWOxkbYtB1tkmA,https://bizgut.usefulmint.com/founders/chunxiang/stranger-alarm/
+Pieter Levels,levelsio,Photo AI,active,Active,Subscription,2023-02,,$68K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.com/founders/pieter-levels/photo-ai/
+Pieter Levels,levelsio,Interior AI,active,Active,Subscription,2022,,$23K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.com/founders/pieter-levels/interior-ai/
+Pieter Levels,levelsio,Remote OK,active,Active,Mixed,2015-02,,$29K,/mo (one-day rate),Sep 2024,founder,https://x.com/levelsio/status/1837707857372106992,https://bizgut.com/founders/pieter-levels/remote-ok/
+Pieter Levels,levelsio,Nomads.com (formerly Nomad List),active,Active,Mixed,2014-07,,$7K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.com/founders/pieter-levels/nomads-com/
+Pieter Levels,levelsio,MAKE (book on bootstrapping),active,Active,One-time,2018-03,,"$4,658","book revenue, month",Aug 2026,founder,https://x.com/levelsio/status/2088427441169584258,https://bizgut.com/founders/pieter-levels/make-book/
+Pieter Levels,levelsio,Vibe Jam,active,Active,Sponsorship,2025-03,,$44K,/mo (bio),Nov 2026,founder,https://x.com/levelsio,https://bizgut.com/founders/pieter-levels/vibe-jam/
+Pieter Levels,levelsio,fly.pieter.com,active,Active,Sponsorship,2025-02,,$1M,ARR (claimed),Mar 2025,founder,https://levels.io/fly-pieter-com-vibecoded-flight-simulator,https://bizgut.com/founders/pieter-levels/fly-pieter-com/
+Pieter Levels,levelsio,Applicant AI,active,Active,Unknown,,,$1K,/mo (one-day rate),Sep 2024,founder,https://x.com/levelsio/status/1837707857372106992,https://bizgut.com/founders/pieter-levels/applicant-ai/
+Pieter Levels,levelsio,levelsio.com merch,active,Active,One-time,2024,,$773,"merch revenue, month",Aug 2026,founder,https://x.com/levelsio/status/2088427441169584258,https://bizgut.com/founders/pieter-levels/levelsio-merch/
+Pieter Levels,levelsio,Go Fucking Do It,unclear,Unconfirmed,Unknown,2014-04,,,,,,,https://bizgut.com/founders/pieter-levels/go-fucking-do-it/
+Pieter Levels,levelsio,Avatar AI (avatarai.me),ended,Became Photo AI,One-time,2022-10,2023,$100K,sales in first 10 days,Nov 2022,founder,https://x.com/levelsio/status/1589737798244118528,https://bizgut.com/founders/pieter-levels/avatar-ai/
+Pieter Levels,levelsio,Rebase (rebase.co),ended,Closed,Services,2021-11,2024,,,,,,https://bizgut.com/founders/pieter-levels/rebase/
+Pieter Levels,levelsio,Drum & Bass & Dubstep Merch,ended,Ended,One-time,2010-06,2010,"$1,876",total,2010,founder,https://levels.io/projects/,https://bizgut.com/founders/pieter-levels/drum-and-bass-merch/
+Pieter Levels,levelsio,Infinite Slop,ended,Closed,Sponsorship,2026-08,2026,,,,,,https://bizgut.com/founders/pieter-levels/infinite-slop/
+Marc Lou,marclou,ShipFast,active,Active,One-time,2023-08,,$548,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/shipfast,https://bizgut.com/founders/marc-lou/shipfast/
+Marc Lou,marclou,DataFast,active,Active,Subscription,2024-10,,$27.4K,MRR,Nov 2026,verified,https://trustmrr.com/startup/datafast,https://bizgut.com/founders/marc-lou/datafast/
+Marc Lou,marclou,TrustMRR,active,Active,Mixed,2025-10,,$35.5K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/trustmrr,https://bizgut.com/founders/marc-lou/trustmrr/
+Marc Lou,marclou,CodeFast,active,Active,Course,2024-11,,$2.8K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/codefast,https://bizgut.com/founders/marc-lou/codefast/
+Marc Lou,marclou,Ship or Die,active,Active,One-time,2026-05,,$1.6K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/ship-or-die,https://bizgut.com/founders/marc-lou/ship-or-die/
+Marc Lou,marclou,MailCheap,active,Active,Subscription,2026-10,,$3.4K,MRR,Nov 2026,verified,https://trustmrr.com/startup/mailcheap,https://bizgut.com/founders/marc-lou/mailcheap/
+Marc Lou,marclou,Indie Page,active,Active,One-time,2023-06,,$255,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/indie-page/
+Marc Lou,marclou,Zenvoice,active,Active,One-time,2024-03,,$187,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/zenvoice/
+Marc Lou,marclou,ByeDispute,active,Active,Credits,2023-11,,$48,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/byedispute/
+Marc Lou,marclou,Stalkr,active,Active,Subscription,2026-08,,$174,MRR,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/stalkr/
+Marc Lou,marclou,Habits Garden,active,Active,Mixed,2022-03,,$39,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/habits-garden/
+Marc Lou,marclou,LaunchViral,active,Active,Course,,,$0,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/launchviral/
+Marc Lou,marclou,SuperShrimp,active,Active,One-time,2025,,$51,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/supershrimp/
+Marc Lou,marclou,WorkbookPDF,active,Active,One-time,,,$19,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/workbookpdf/
+Marc Lou,marclou,PoopUp,active,Active,One-time,,,$9,in one month,Oct 2026,founder,https://marclou.com/tweets/i-made-107-142-in-october-2026,https://bizgut.com/founders/marc-lou/poopup/
+Marc Lou,marclou,MakeLanding (formerly LandingAI),sold,Sold,Mixed,2023-04,2023-11,"$35,000",sale price,Nov 2023,founder,https://marclou.com/tweets/i-sold-makelanding-for-35-000-my-3rd-acquisition-this-year,https://bizgut.com/founders/marc-lou/makelanding/
+Marc Lou,marclou,GameWidget,sold,Sold,Unknown,,2023,"$4,300",sale price,Jan 2023,founder,https://marclou.com/tweets/i-sold-my-startup-for-4-300-after-reaching-80-mrr,https://bizgut.com/founders/marc-lou/gamewidget/
+Marc Lou,marclou,BioAge,ended,Ended,One-time,2025,,$0,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/marclou,https://bizgut.com/founders/marc-lou/bioage/
+Marc Lou,marclou,Sponsor My Body (HYROX race sponsorship),ended,Race completed,Sponsorship,2026-09,2026-09,$116K,all-time,Nov 2026,verified,https://trustmrr.com/startup/marclou-1,https://bizgut.com/founders/marc-lou/sponsor-my-body/
+Marc Lou,marclou,VirallyBot,ended,Shut down,Subscription,2018,,$68K,"all-time, Stripe",Nov 2026,verified,https://trustmrr.com/startup/virallybot,https://bizgut.com/founders/marc-lou/virallybot/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Revid.ai (formerly Typeframes),active,Active,Subscription,2024-04,,$600K,MRR,Apr 2026,founder,https://www.tmaker.io/blog/i-ve-killed-more-products-than-most-people-launch,https://bizgut.com/founders/tibo/revid/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Outrank.so (formerly ContentPie),active,Active,Subscription,2024,,$300K,MRR,Apr 2026,founder,https://www.tmaker.io/blog/how-we-turned-300-into-3-million,https://bizgut.com/founders/tibo/outrank/
+Thibault (Tibo) Louis-Lucas,tibo_maker,SuperX,active,Active,Subscription,,,$16.2K,"MRR, Stripe-verified",Nov 2026,verified,https://trustmrr.com/startup/superx,https://bizgut.com/founders/tibo/superx/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Bazzly,active,Active,Subscription,,,$42.3K,"MRR, Stripe-verified",Nov 2026,verified,https://trustmrr.com/startup/bazzly,https://bizgut.com/founders/tibo/bazzly/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Squad (formerly MissionControlHQ),active,Active,Subscription,2026-09,,$99/month,/mo per squad,Nov 2026,official,https://squad.so/pricing,https://bizgut.com/founders/tibo/squad/
+Thibault (Tibo) Louis-Lucas,tibo_maker,PostSyncer,active,Active,Subscription,2025,,$4K,MRR,Jan 2026,founder,https://www.tmaker.io/blog/my-goals-for-2026,https://bizgut.com/founders/tibo/postsyncer/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Feather.so,active,Active,Subscription,2024-06,,$10.3K,MRR,Dec 2025,founder,https://www.tmaker.io/blog/5-6x-revenue-growth-in-1-year-my-2025-review,https://bizgut.com/founders/tibo/feather/
+Thibault (Tibo) Louis-Lucas,tibo_maker,TMAKER Founder Room (launched as Founder Circle),active,Active,Mixed,2026-07,,$15K,MRR at launch,Jul 2026,founder,https://www.tmaker.io/blog/0-to-15-000-mo-in-36-hours,https://bizgut.com/founders/tibo/founder-room/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Tweet Hunter,sold,Sold,Subscription,2021,2022,$8M,"sale with Taplio, per Tibo (elsewhere $10M)",2022,founder,https://x.com/tibo_maker/status/2048696207652896877,https://bizgut.com/founders/tibo/tweet-hunter/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Taplio,sold,Sold,Subscription,,2022,,,,,,https://bizgut.com/founders/tibo/taplio/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Typeframes,ended,Merged into Revid,Mixed,2023-09,2024,<$1K,/mo at purchase,Sep 2023,founder,https://www.tmaker.io/blog/a-new-chapter-for-typeframes,https://bizgut.com/founders/tibo/typeframes/
+Thibault (Tibo) Louis-Lucas,tibo_maker,MagiCats,ended,Failed; relaunch now free,One-time,,2018,,,,,,https://bizgut.com/founders/tibo/magicats/
+Thibault (Tibo) Louis-Lucas,tibo_maker,GeoLeads,ended,Closed,Subscription,,,,,,,,https://bizgut.com/founders/tibo/geoleads/
+Thibault (Tibo) Louis-Lucas,tibo_maker,AnimStats,ended,Closed,Subscription,,,,,,,,https://bizgut.com/founders/tibo/animstats/
+Thibault (Tibo) Louis-Lucas,tibo_maker,Tweet Butler Digest,ended,Closed,Subscription,,,,,,,,https://bizgut.com/founders/tibo/tweet-butler-digest/
+Thibault (Tibo) Louis-Lucas,tibo_maker,ConvertRec,ended,Closed,Services,,,,,,,,https://bizgut.com/founders/tibo/convertrec/
+Thibault (Tibo) Louis-Lucas,tibo_maker,ProductLift,ended,Closed,Unknown,,,,,,,,https://bizgut.com/founders/tibo/productlift/
+Arvid Kahl,arvidkahl,Zero to Sold,active,Active,One-time,2020-06,,$13.7K,"in 5 weeks, three stores",Aug 2020,founder,https://x.com/arvidkahl/status/1290290411567628289,https://bizgut.com/founders/arvid-kahl/zero-to-sold/
+Arvid Kahl,arvidkahl,The Embedded Entrepreneur,active,Active,One-time,2021-05,,$11.6K,"in 2 weeks, Gumroad + Amazon (our sum)",Jun 2021,founder,https://x.com/arvidkahl/status/1401142395710889987,https://bizgut.com/founders/arvid-kahl/the-embedded-entrepreneur/
+Arvid Kahl,arvidkahl,Find your Following,active,Active,Course,2022-01,,,,,,,https://bizgut.com/founders/arvid-kahl/find-your-following/
+Arvid Kahl,arvidkahl,PermanentLink,active,Active,Subscription,2020-10,,$5,/mo Beginner,Nov 2026,official,https://permanent.link/,https://bizgut.com/founders/arvid-kahl/permanentlink/
+Arvid Kahl,arvidkahl,Podline,active,Active,Subscription,,,$20,/mo Solo Creator,Nov 2026,official,https://podline.fm/,https://bizgut.com/founders/arvid-kahl/podline/
+Arvid Kahl,arvidkahl,Clarity Call consulting,active,Active,Services,,,$200,/30 min,Nov 2026,official,https://bootstrappedfounder.gumroad.com/l/clarity-call,https://bizgut.com/founders/arvid-kahl/clarity-call/
+Arvid Kahl,arvidkahl,Twitter Teardowns,active,Active,Services,,,$200,per teardown,Nov 2026,official,https://teardown.me/,https://bizgut.com/founders/arvid-kahl/twitter-teardowns/
+Arvid Kahl,arvidkahl,The Bootstrapped Founder swag store,active,Active,One-time,,,,,,,,https://bizgut.com/founders/arvid-kahl/bootstrapped-founder-shop/
+Arvid Kahl,arvidkahl,Podscan,sold,Sold,Subscription,2024,2026-08,~$6K,MRR,Jun 2025,founder,https://thebootstrappedfounder.com/when-profitability-disappears-a-podscan-reality-check/,https://bizgut.com/founders/arvid-kahl/podscan/
+Arvid Kahl,arvidkahl,FeedbackPanda,sold,Sold,Subscription,2017,2019,$55K,MRR at sale,2019,founder,https://www.indiehackers.com/post/we-sold-our-saas-h4eBj17o2vUaqXBP4COJ,https://bizgut.com/founders/arvid-kahl/feedbackpanda/
+Arvid Kahl,arvidkahl,The Bootstrapped Founder (sponsorships),unclear,Unconfirmed,Sponsorship,2019-11,,,,,,,https://bizgut.com/founders/arvid-kahl/the-bootstrapped-founder/
+Arvid Kahl,arvidkahl,Handwritten Zero to Sold NFTs,ended,Abandoned,One-time,,,1 of 10,NFTs sold,Mar 2022,founder,https://thebootstrappedfounder.com/how-i-fortunately-failed-to-launch-an-nft-collection/,https://bizgut.com/founders/arvid-kahl/handwritten-nfts/
+Arvid Kahl,arvidkahl,Obergudt,ended,Kahl left,Unknown,,2017,,,,,,https://bizgut.com/founders/arvid-kahl/obergudt/
+Tony Dinh,tdinh_me,TypingMind,active,Active,Mixed,2023-03,,$137K,"/mo, per his X bio",Nov 2026,founder,https://x.com/tdinh_me,https://bizgut.com/founders/tony-dinh/typingmind/
+Tony Dinh,tdinh_me,DevUtils,active,Active,One-time,2020-09,,$5K,"/mo, per his X bio",Nov 2026,founder,https://x.com/tdinh_me,https://bizgut.com/founders/tony-dinh/devutils/
+Tony Dinh,tdinh_me,My Indie Book,active,Active,One-time,2025-06,,"1,733",copies sold,Nov 2026,founder,https://www.myindiebook.com/,https://bizgut.com/founders/tony-dinh/my-indie-book/
+Tony Dinh,tdinh_me,Image.Social,active,Active,Subscription,2024,,$9,/mo Starter list,Nov 2026,official,https://image.social/pricing,https://bizgut.com/founders/tony-dinh/image-social/
+Tony Dinh,tdinh_me,Make A Website (Make Website: AI Site Builder),active,Active,Subscription,2026-06,,$19.99,/mo Pro,Nov 2026,official,https://apps.apple.com/us/app/make-website-ai-site-builder/id6773273657,https://bizgut.com/founders/tony-dinh/make-website/
+Tony Dinh,tdinh_me,Pulse: Paddle Revenue,active,Active,One-time,2026-05,,$19,source code,Nov 2026,official,https://pulserevenue.app/,https://bizgut.com/founders/tony-dinh/pulse/
+Tony Dinh,tdinh_me,Aside: On-Device AI Chat,active,Active,One-time,2026-05,,$9.99,paid app,Nov 2026,official,https://apps.apple.com/us/app/aside-on-device-ai-chat/id6771574702,https://bizgut.com/founders/tony-dinh/aside/
+Tony Dinh,tdinh_me,Offline Hacker News,active,Active,One-time,2026-11,,$10,paid app,Nov 2026,official,https://apps.apple.com/us/app/offline-hacker-news/id6827453798,https://bizgut.com/founders/tony-dinh/offline-hacker-news/
+Tony Dinh,tdinh_me,Fabricly - AI Fabric Checker,active,Active,Subscription,2026-06,,$7.99,/mo,Nov 2026,official,https://apps.apple.com/us/app/fabricly-ai-fabric-checker/id6780906821,https://bizgut.com/founders/tony-dinh/fabricly/
+Tony Dinh,tdinh_me,Tailii - Surprise Countdown,active,Active,One-time,2026-08,,$9.99,10-event pack,Nov 2026,official,https://apps.apple.com/us/app/tailii-surprise-countdown/id6790665183,https://bizgut.com/founders/tony-dinh/tailii/
+Tony Dinh,tdinh_me,Skyline: Flight Log & Globe,active,Active,One-time,2026-05,,$19,source code,Nov 2026,official,https://flownmap.com/,https://bizgut.com/founders/tony-dinh/skyline/
+Tony Dinh,tdinh_me,Survive 10 Waves,active,Active,One-time,2026-08,,$9,on Steam,Dec 2026,official,https://store.steampowered.com/app/5330720/,https://bizgut.com/founders/tony-dinh/survive-10-waves/
+Tony Dinh,tdinh_me,Black Magic (BlackMagic.so),sold,Sold,Subscription,2021-05,2023-05,$14K,MRR at sale,May 2023,founder,https://news.tonydinh.com/p/may-2023-i-sold-my-2-years-old-business,https://bizgut.com/founders/tony-dinh/black-magic/
+Tony Dinh,tdinh_me,Xnapper,sold,Sold,One-time,2022-06,2024-03,~$4K,/mo at sale,Mar 2024,founder,https://news.tonydinh.com/p/another-6-figure-exit-and-the-future,https://bizgut.com/founders/tony-dinh/xnapper/
+Tony Dinh,tdinh_me,DriveStats.io,sold,Sold,Unknown,2021,2021,"$1,800",sale price,Jul 2021,founder,https://news.tonydinh.com/p/i-sold-my-side-project,https://bizgut.com/founders/tony-dinh/drivestats/
+Tony Dinh,tdinh_me,AskCommand,unclear,Unconfirmed,Credits,2022,,$100,total,Nov 2022,founder,https://news.tonydinh.com/p/oct-2022-updates-i-will-write-a-book,https://bizgut.com/founders/tony-dinh/askcommand/
+Tony Dinh,tdinh_me,VoiceDual,unclear,Unconfirmed,One-time,2023-12,,$0,revenue,Dec 2023,founder,https://news.tonydinh.com/p/2023-recap,https://bizgut.com/founders/tony-dinh/voicedual/
+Tony Dinh,tdinh_me,EmojiAI,ended,Domain now for sale,Unknown,2022,,$4.99,sales after launch,Mar 2022,founder,https://news.tonydinh.com/p/february-2022-updates-6-months-milestone-1019620,https://bizgut.com/founders/tony-dinh/emojiai/
+Danny Postma,dannypostma,HeadshotPro,active,Active,Mixed,2023-03,,$10M+,revenue since launch,Nov 2026,founder,https://www.headshotpro.com/about,https://bizgut.com/founders/danny-postma/headshotpro/
+Danny Postma,dannypostma,Landingfolio,active,Active,Mixed,2015,,$270,MRR,May 2020,founder,https://www.indiehackers.com/post/case-study-making-5-figure-revenue-from-showcasing-landing-pages-d17967c756,https://bizgut.com/founders/danny-postma/landingfolio/
+Danny Postma,dannypostma,HairstyleAI,active,Active,One-time,2023-06,,,,,,,https://bizgut.com/founders/danny-postma/hairstyleai/
+Danny Postma,dannypostma,SEO Blueprint course,active,Active,Course,,,"6,128",copies sold (page counter),Nov 2026,founder,https://www.dannypostma.com/seo,https://bizgut.com/founders/danny-postma/seo-blueprint/
+Danny Postma,dannypostma,Landing page course,active,Active,Course,,,$89,one-time,Nov 2026,official,https://www.dannypostma.com/landing-page,https://bizgut.com/founders/danny-postma/landing-page-course/
+Danny Postma,dannypostma,ProIntro,active,Active,Subscription,,,$49,/yr Pro,Nov 2026,official,https://www.prointro.com/pricing,https://bizgut.com/founders/danny-postma/prointro/
+Danny Postma,dannypostma,Figcomponents and Flowponent,active,Active,Unknown,2022,,,,,,,https://bizgut.com/founders/danny-postma/component-libraries/
+Danny Postma,dannypostma,Headlime,sold,Sold,Subscription,2020-06,2021-03,$20K,MRR,Feb 2021,founder,https://www.failory.com/interview/headlime,https://bizgut.com/founders/danny-postma/headlime/
+Danny Postma,dannypostma,TattoosAI,sold,Sold,Unknown,2022-09,2024-03,,,,,,https://bizgut.com/founders/danny-postma/tattoosai/
+Danny Postma,dannypostma,Deep Agency (earlier version now PhotoShed),unclear,Unconfirmed,Subscription,2023-03,,"$1,361",MRR after 24 hours,Mar 2023,founder,https://x.com/dannypostma/status/1632895515477135361,https://bizgut.com/founders/danny-postma/deep-agency/
+Danny Postma,dannypostma,Headline Formulas (ebook),unclear,Unconfirmed,One-time,,,,,,,,https://bizgut.com/founders/danny-postma/headline-formulas/
+Danny Postma,dannypostma,ProfilePicture.AI,ended,Now a free HeadshotPro tool,Unknown,2022-10,,6 figures,first-week sales,2022,founder,https://thebootstrappedfounder.com/danny-postma-an-indie-hackers-business-evolution/,https://bizgut.com/founders/danny-postma/profilepicture-ai/
+Danny Postma,dannypostma,StockAI,ended,Discontinued,Unknown,2022,,,,,,,https://bizgut.com/founders/danny-postma/stockai/
+Danny Postma,dannypostma,Parity Bar,ended,Discontinued,Unknown,2020-08,,,,,,,https://bizgut.com/founders/danny-postma/parity-bar/
+Jon Yongfook,yongfook,Bannerbear (formerly Previewmojo),active,Active,Subscription,2019,,$50K,MRR,Jul 2023,founder,https://www.bannerbear.com/blog/7-lessons-growing-a-bootstrapped-saas-to-50k-mrr/,https://bizgut.com/founders/jon-yongfook/bannerbear/
+Jon Yongfook,yongfook,Roborabbit (formerly Browserbear),active,Active,Subscription,2023-07,,$49,/mo entry,Nov 2026,official,https://www.roborabbit.com/pricing/,https://bizgut.com/founders/jon-yongfook/roborabbit/
+Jon Yongfook,yongfook,Clipcat,active,Active,Subscription,2025-02,,$99,/mo entry,Nov 2026,official,https://www.clipcat.com/pricing/,https://bizgut.com/founders/jon-yongfook/clipcat/
+Jon Yongfook,yongfook,Open Source Food (renamed NibbleDish),sold,Sold,Unknown,2007-03,2009-02,,,,,,https://bizgut.com/founders/jon-yongfook/open-source-food/
+Jon Yongfook,yongfook,Promomatic,sold,Sold,One-time,2018-10,2019-06,$2,per design,Oct 2018,founder,https://blog.yongfook.com/startup-2-promomatic.html,https://bizgut.com/founders/jon-yongfook/promomatic/
+Jon Yongfook,yongfook,Montage,sold,Sold,Free,2018-11,2019-06,,,,,,https://bizgut.com/founders/jon-yongfook/montage/
+Jon Yongfook,yongfook,Beatrix,unclear,Unconfirmed,Subscription,2013-08,,$4K,/mo,Aug 2014,founder,https://blog.yongfook.com/1-year-as-a-digital-nomad-how-to-build-a-business-by-the-beach.html,https://bizgut.com/founders/jon-yongfook/beatrix/
+Jon Yongfook,yongfook,Growth Hacking Handbook,unclear,Unconfirmed,One-time,2014-01,,"$12,775",preorders,Feb 2014,official,https://publishizer.com/growth-hacking-handbook/,https://bizgut.com/founders/jon-yongfook/growth-hacking-handbook/
+Jon Yongfook,yongfook,Intellihelper,unclear,Unconfirmed,Subscription,2015,,$49,/mo entry,Apr 2015,third-party,https://www.techinasia.com/intellihelper-customer-support-saas,https://bizgut.com/founders/jon-yongfook/intellihelper/
+Jon Yongfook,yongfook,Pitchpigeon,unclear,Unconfirmed,One-time,,,$49,per pitch,Jul 2013,official,https://web.archive.org/web/20130719012306/http://pitchpigeon.com/pricing,https://bizgut.com/founders/jon-yongfook/pitchpigeon/
+Jon Yongfook,yongfook,Votemojo,ended,Shut down,Subscription,,,$49,/mo lowest plan,Nov 2019,founder,https://www.bannerbear.com/blog/don-t-charge-a-month-for-your-product/,https://bizgut.com/founders/jon-yongfook/votemojo/
+Jon Yongfook,yongfook,Tech Jobs Asia,ended,Shut down,One-time,2018-12,,,,,,,https://bizgut.com/founders/jon-yongfook/tech-jobs-asia/
+Jon Yongfook,yongfook,Hyperjump (Paperless),ended,Shut down,Unknown,2019-01,,,,,,,https://bizgut.com/founders/jon-yongfook/hyperjump/
+Jon Yongfook,yongfook,Tropic,ended,Pivoted into Talkshow,Subscription,2019-02,,$1,per user / mo,Mar 2019,founder,https://blog.yongfook.com/startup-6-tropic.html,https://bizgut.com/founders/jon-yongfook/tropic/
+Jon Yongfook,yongfook,Talkshow,ended,Shut down,Subscription,2019-04,2019-09,7,"paying teams, all churned",Aug 2019,founder,https://blog.yongfook.com/talkshow-pivot.html,https://bizgut.com/founders/jon-yongfook/talkshow/
+TualatriX,tualatrix,PasteNow,active,Active,One-time,2021-04,,$7.99,one-time,Nov 2026,official,https://pastenow.app/purchase/,https://bizgut.com/founders/tualatrix/pastenow/
+TualatriX,tualatrix,PopAgent,active,Active,One-time,2026-11,,$21,"launch price, 1 Mac",Nov 2026,official,https://popagent.ai/pricing/,https://bizgut.com/founders/tualatrix/popagent/
+TualatriX,tualatrix,Manico,active,Active,One-time,2013-07,,~30,sales on day one,Jul 2013,founder,https://imtx.me/blog/after-releasing-manico-1-0/,https://bizgut.com/founders/tualatrix/manico/
+TualatriX,tualatrix,PopTranslate,active,Active,Subscription,2025-03,,$1.99,/mo Pro,Nov 2026,official,https://poptranslate.app/en/pricing/,https://bizgut.com/founders/tualatrix/poptranslate/
+TualatriX,tualatrix,MarkMark,active,Active,Mixed,2024-03,,$9.99,/yr Pro,Nov 2026,official,https://apps.apple.com/us/app/id6475077023,https://bizgut.com/founders/tualatrix/markmark/
+TualatriX,tualatrix,In Translator,active,Active,Subscription,2019-11,,$14.99,/yr Pro,Nov 2026,official,https://apps.apple.com/us/app/id1485156510,https://bizgut.com/founders/tualatrix/in-translator/
+TualatriX,tualatrix,Juice for Spotify & Music,active,Active,One-time,2019-09,,$2.99,one-time,Nov 2026,official,https://apps.apple.com/us/app/id1478610778,https://bizgut.com/founders/tualatrix/juice/
+TualatriX,tualatrix,One Switch,active,Active,Mixed,2019,,¥29,one device,Nov 2026,official,https://lizhi.shop/products/one-switch,https://bizgut.com/founders/tualatrix/one-switch/
+TualatriX,tualatrix,Moment,active,Active,One-time,2020,,¥30,one user,Nov 2026,official,https://lizhi.shop/products/moment,https://bizgut.com/founders/tualatrix/moment/
+TualatriX,tualatrix,效率控 (AnyKit),unclear,Unconfirmed,Subscription,2019-01,,¥6,/mo Pro,Nov 2026,official,https://apps.apple.com/cn/app/id1435159279,https://bizgut.com/founders/tualatrix/anykit/
+TualatriX,tualatrix,Contract app development,unclear,Unconfirmed,Services,,,,,,,,https://bizgut.com/founders/tualatrix/contract-development/
+TualatriX,tualatrix,奇点 for 微博 (Qidian),ended,Delisted,One-time,2015-02,,¥18,price,Apr 2015,third-party,https://sspai.com/post/28495,https://bizgut.com/founders/tualatrix/qidian/
+Kitze,thekitze,Tinkerer Club,active,Active,Mixed,,,$223K,"in 30 days to Feb 9, 2026, whole Polar account",Feb 2026,verified,https://trustmrr.com/startup/kitze.md,https://bizgut.com/founders/kitze/tinkerer-club/
+Kitze,thekitze,Zero To Shipped,active,Active,One-time,2023-04,,$144K,"all-time, Lemon Squeezy store",May 2026,verified,https://trustmrr.com/startup/zerotoshipped.md,https://bizgut.com/founders/kitze/zero-to-shipped/
+Kitze,thekitze,Sizzy,active,Active,Mixed,2017-04,,$499,lifetime licence,Nov 2026,official,https://sizzy.co/pricing,https://bizgut.com/founders/kitze/sizzy/
+Kitze,thekitze,Benji,active,Active,Subscription,2022,,$28.5K,"all-time, Lemon Squeezy store",May 2026,verified,https://trustmrr.com/startup/benji.md,https://bizgut.com/founders/kitze/benji/
+Kitze,thekitze,Kanso,active,Active,Mixed,,,$99,/yr Pro,Nov 2026,official,https://kanso.so/,https://bizgut.com/founders/kitze/kanso/
+Kitze,thekitze,Healthmaxx,active,Active,Free,2026-10,,,,,,,https://bizgut.com/founders/kitze/healthmaxx/
+Kitze,thekitze,Sotto,active,Active,One-time,,,$49,one-time,Nov 2026,official,https://sotto.to/,https://bizgut.com/founders/kitze/sotto/
+Kitze,thekitze,Supermac,active,Active,One-time,,,$99,one-time,Nov 2026,official,https://supermac.io/,https://bizgut.com/founders/kitze/supermac/
+Kitze,thekitze,JustWrite,active,Active,One-time,,,$29,one-time,Nov 2026,official,https://justwrite.ink/,https://bizgut.com/founders/kitze/justwrite/
+Kitze,thekitze,DMX,active,Active,One-time,,,$19,one-time,Nov 2026,official,https://dmx.to/,https://bizgut.com/founders/kitze/dmx/
+Kitze,thekitze,Tubely,active,Active,One-time,,,$19,one-time,Nov 2026,official,https://www.kitze.io/bonkers,https://bizgut.com/founders/kitze/tubely/
+Kitze,thekitze,Passlock,active,Active,One-time,,,$14,one-time,Nov 2026,official,https://passlock.to/,https://bizgut.com/founders/kitze/passlock/
+Kitze,thekitze,Glink,active,Active,Mixed,,,$19,/mo Pro,Nov 2026,official,https://glink.so/pricing,https://bizgut.com/founders/kitze/glink/
+Kitze,thekitze,ReleaseFlow,active,Active,Mixed,,,$99,/yr Indie,Nov 2026,official,https://releaseflow.net/,https://bizgut.com/founders/kitze/releaseflow/
+Kitze,thekitze,Perkz,active,Active,Subscription,,,$9.99,/mo Pro,Nov 2026,official,https://perkz.to/,https://bizgut.com/founders/kitze/perkz/
+Kitze,thekitze,Flavors,active,Active,Subscription,,,$49,/yr Pro,Nov 2026,official,https://flavors.design/pricing,https://bizgut.com/founders/kitze/flavors/
+Kitze,thekitze,Sponsorships on kitze.io,active,Active,Sponsorship,,,$149,/mo sponsor,Nov 2026,official,https://www.kitze.io/sponsors,https://bizgut.com/founders/kitze/sponsorships/
+Kitze,thekitze,Workshops and React Academy,active,Active,Services,,,,,,,,https://bizgut.com/founders/kitze/workshops/
+Kitze,thekitze,gifs.so,active,Active,Subscription,,,$12,/mo API Pro,Nov 2026,official,https://gifs.so/pricing,https://bizgut.com/founders/kitze/gifs-so/
+Damon Chen,damonchen,Testimonial.to,active,Active,Subscription,2020-12,,$109K,MRR,Nov 2025,official,https://profile.stripe.com/@testimonial/m/RwNwxLnW,https://bizgut.com/founders/damon-chen/testimonial/
+Damon Chen,damonchen,PDF.ai (formerly Looseleaf.ai),active,Active,Subscription,2023-05,,$336K,ARR,Apr 2025,founder,https://x.com/damonchen/status/1909313306218901876,https://bizgut.com/founders/damon-chen/pdf-ai/
+Damon Chen,damonchen,PDFgen.com,active,Active,Credits,,,$29,/mo Starter,Nov 2026,official,https://pdfgen.com/pricing,https://bizgut.com/founders/damon-chen/pdfgen/
+Damon Chen,damonchen,StreetInterview.ai,active,Active,Credits,2025-09,,$10,/20 credits,Nov 2026,official,https://streetinterview.ai/pricing,https://bizgut.com/founders/damon-chen/streetinterview-ai/
+Damon Chen,damonchen,Chat.sh,active,Active,Subscription,2026-09,,$9,/mo entry,Nov 2026,official,https://chat.sh/,https://bizgut.com/founders/damon-chen/chat-sh/
+Damon Chen,damonchen,Docsium,active,Active,Subscription,2023-04,,$833,MRR,Jul 2024,founder,https://x.com/damengchen/status/1810381540679102926,https://bizgut.com/founders/damon-chen/docsium/
+Damon Chen,damonchen,QuickyAI,active,Active,One-time,2023-06,,$1.4K,"in 2 months, pre-sale",Jun 2023,founder,https://www.linkedin.com/posts/damengchen_i-acquired-quickyaicom-as-my-3rd-acquisition-activity-7077706535212118016-cT1_,https://bizgut.com/founders/damon-chen/quickyai/
+Damon Chen,damonchen,Mailcheep,active,Active,One-time,2026-01,,$99,one-time,Nov 2026,official,https://mailcheep.com/,https://bizgut.com/founders/damon-chen/mailcheep/
+Damon Chen,damonchen,Embed.so,active,Active,Subscription,,,,,,,,https://bizgut.com/founders/damon-chen/embed-so/
+Damon Chen,damonchen,Supportman,sold,Sold,Subscription,2021-06,2024-11,$27K,purchase price,Jun 2021,founder,https://threadreaderapp.com/thread/1408088057140547592.html,https://bizgut.com/founders/damon-chen/supportman/
+Damon Chen,damonchen,Gotcha.video,unclear,Unconfirmed,Unknown,2026-05,,,,,,,https://bizgut.com/founders/damon-chen/gotcha-video/
+Damon Chen,damonchen,Channel.so,unclear,Unconfirmed,Mixed,,,,,,,,https://bizgut.com/founders/damon-chen/channel-so/
+Damon Chen,damonchen,Backlogs.co,ended,Historical,Subscription,,,$1.99,total,2020,founder,https://x.com/damengchen/status/1344525420813697024,https://bizgut.com/founders/damon-chen/backlogs/
+Damon Chen,damonchen,Influenswer,ended,Historical,One-time,,,$0,total,2020,founder,https://x.com/damengchen/status/1344525420813697024,https://bizgut.com/founders/damon-chen/influenswer/
+Daniel Nguyen,daniel_nguyenx,BoltAI,active,Active,One-time,,,$500K+,revenue to date,Jan 2026,founder,https://github.com/longseespace/longseespace/commit/c482fb0d0d50d6878d577755b23d17621abe4208,https://bizgut.com/founders/daniel-nguyen/boltai/
+Daniel Nguyen,daniel_nguyenx,PDF Pals,active,Active,One-time,2023,,1000+,paid customers,Jan 2026,founder,https://github.com/longseespace/longseespace/commit/c482fb0d0d50d6878d577755b23d17621abe4208,https://bizgut.com/founders/daniel-nguyen/pdf-pals/
+Daniel Nguyen,daniel_nguyenx,KTool,active,Active,Mixed,2022,,$1.5K,MRR,Mar 2025,founder,https://www.indiehackers.com/post/tech/making-30k-mo-from-an-ai-product-with-a-perpetual-license-cRvgt7fySrr3M76MSVas,https://bizgut.com/founders/daniel-nguyen/ktool/
+Daniel Nguyen,daniel_nguyenx,StatusBoard,ended,Closed,Unknown,,,$25,"/mo, historical",Undated,founder,https://indiepa.ge/dan,https://bizgut.com/founders/daniel-nguyen/statusboard/
+Daniel Nguyen,daniel_nguyenx,WordPress consulting practice,ended,Closed,Services,,,$100K,revenue before closing,Undated,founder,https://newsletter.danielnguyen.me/p/sep-2024-interview-on-indie-hackers,https://bizgut.com/founders/daniel-nguyen/wordpress-consulting/
+Daniel Nguyen,daniel_nguyenx,WordPress themes and plugins,ended,Failed attempt,Unknown,,,,,,,,https://bizgut.com/founders/daniel-nguyen/wordpress-themes-and-plugins/
+Daniel Nguyen,daniel_nguyenx,Invision Power Board plugin (unnamed),ended,Historical,Unknown,,,,,,,,https://bizgut.com/founders/daniel-nguyen/invision-forum-plugin/
+Daniel Nguyen,daniel_nguyenx,AI freelance engagements,ended,Historical,Services,,,,,,,,https://bizgut.com/founders/daniel-nguyen/ai-freelance-work/
+Josh Pigford,Shpigford,FirstIndex,active,Active,Services,2026,,,,,,,https://bizgut.com/founders/josh-pigford/firstindex/
+Josh Pigford,Shpigford,Initial Commit,active,Active,Mixed,2026,,356,founding members,Nov 2026,official,https://initialcommit.co/club,https://bizgut.com/founders/josh-pigford/initial-commit/
+Josh Pigford,Shpigford,Granite,active,Active,Subscription,2026-05,,$99,/year,Nov 2026,official,https://granite.co/pricing,https://bizgut.com/founders/josh-pigford/granite/
+Josh Pigford,Shpigford,Super Fantastic,active,Active,One-time,2025,,,,,,,https://bizgut.com/founders/josh-pigford/super-fantastic/
+Josh Pigford,Shpigford,Baremetrics,sold,Sold,Subscription,2013-11,2020-11,$49K,MRR,May 2016,official,https://web.archive.org/web/20160503010202/https://demo.baremetrics.com/stats/mrr/dashboard.json,https://bizgut.com/founders/josh-pigford/baremetrics/
+Josh Pigford,Shpigford,Rumored (Rumored.ai),sold,Sold,One-time,2026-03,,"$10,000",sale price,2026,founder,https://joshpigford.com/projects,https://bizgut.com/founders/josh-pigford/rumored/
+Josh Pigford,Shpigford,NameSnag,sold,Sold,Unknown,2025,,"$15,000",sale price,2025,founder,https://joshpigford.com/projects,https://bizgut.com/founders/josh-pigford/namesnag/
+Josh Pigford,Shpigford,Optic,sold,Sold,Unknown,,,$24.4K,sale price,Feb 2025,third-party,https://www.indiehackers.com/post/tech/from-idea-to-24k-exit-in-30-days-how-josh-pigford-speedran-his-saas-like-a-video-game-GN38dc6PAbsjjktdqjsu,https://bizgut.com/founders/josh-pigford/optic/
+Josh Pigford,Shpigford,LinkScout,sold,Sold,Unknown,2023,,"$25,000",sale price,Undated,founder,https://joshpigford.com/projects,https://bizgut.com/founders/josh-pigford/linkscout/
+Josh Pigford,Shpigford,"Smaller sales, 2022-2026",sold,Sold,Unknown,2022,,"$47,500",combined sale prices (our sum),Undated,estimate,https://joshpigford.com/projects,https://bizgut.com/founders/josh-pigford/smaller-sales/
+Josh Pigford,Shpigford,TheAppleBlog,sold,Sold,Unknown,2004,2008-09,"$75,000","sale price, plus a job",Sep 2008,founder,https://joshpigford.com/projects/theappleblog,https://bizgut.com/founders/josh-pigford/theappleblog/
+Josh Pigford,Shpigford,PopSurvey and Temper,sold,Sold,Subscription,2011,2014,$5K,"/mo, both apps",Sep 2013,founder,https://news.ycombinator.com/item?id=6437054,https://bizgut.com/founders/josh-pigford/popsurvey/
+Josh Pigford,Shpigford,Fugitive Toys,sold,Sold,One-time,2006,,"$26,000",sale price,Undated,founder,https://joshpigford.com/projects/fugitive-toys,https://bizgut.com/founders/josh-pigford/fugitive-toys/
+Josh Pigford,Shpigford,Maybe Finance (Maybe),ended,Shut down,Subscription,2021,2026,About 200,paying customers,Jul 2025,founder,https://x.com/Shpigford/status/1947725345244709240,https://bizgut.com/founders/josh-pigford/maybe-finance/
+Josh Pigford,Shpigford,Deck Foundry,ended,Shut down,Services,2012,,,,,,,https://bizgut.com/founders/josh-pigford/deck-foundry/
+Yihui,yihui_indie,Skillry,active,Active,Mixed,,,"$6,032",MRR,"Nov 19, 2026",verified,https://trustmrr.com/startup/skillry,https://bizgut.com/founders/yihui/skillry/
+Yihui,yihui_indie,BizPeel,active,Active,Subscription,2026-10,,"$1,187",MRR,"Nov 19, 2026",verified,https://trustmrr.com/startup/bizpeel,https://bizgut.com/founders/yihui/bizpeel/
+Yihui,yihui_indie,MkAnime,active,Active,Credits,,,$19.90,/mo entry,Nov 2026,official,https://mkanime.ai/pricing,https://bizgut.com/founders/yihui/mkanime/
+Yihui,yihui_indie,Happy AI Coding,active,Active,Course,,,"4,000+",learners claimed,Seen Nov 2026,founder,https://happyaicoding.com/#pricing,https://bizgut.com/founders/yihui/happy-ai-coding/
+Yihui,yihui_indie,Linggan Teleprompter / AI Teleprompter,active,Active,Subscription,,,$2.99,/week entry,Nov 2026,official,https://apps.apple.com/us/app/ai-teleprompter-voice-sync/id6749378913,https://bizgut.com/founders/yihui/linggan-teleprompter/
+Yihui,yihui_indie,Yihui creator sponsorships,active,Active,Sponsorship,,,"CNY 10,000",asking per integration,Nov 2026,official,https://yihui.dev/hire,https://bizgut.com/founders/yihui/creator-sponsorships/
+Yihui,yihui_indie,Learn AI Cut,active,Active,Course,,,CNY 49,course price,Nov 2026,official,https://learn-ai-cut.com/,https://bizgut.com/founders/yihui/learn-ai-cut/
+Yihui,yihui_indie,Private Venture,unclear,Undisclosed,Subscription,,,$878,MRR,"Nov 19, 2026",verified,https://trustmrr.com/startup/teatealand-ltd,https://bizgut.com/founders/yihui/private-venture/
+Yihui,yihui_indie,MakeAD,unclear,Linked experiment,Credits,,,$16.60,"/mo, billed yearly",Nov 2026,official,https://make-ad.com/pricing,https://bizgut.com/founders/yihui/makead/
+Yihui,yihui_indie,Xiaobaotong: 50 AI Side Hustles,unclear,Listed,One-time,2024-06,,773,purchased readers,Nov 2026,official,https://xiaobot.net/p/aisidejob50,https://bizgut.com/founders/yihui/xiaobaotong-column/
+Yihui,yihui_indie,Xiaobot: AI Product Observations and Indie Development Diary,unclear,Listed,Subscription,,,0,purchased readers,Nov 2026,official,https://xiaobot.net/p/ai-dev-dairy,https://bizgut.com/founders/yihui/xiaobot-developer-diary/
+Yihui,yihui_indie,TeaTeaLand travel assistant,unclear,Offer still listed,Services,2024-09,,US$130,revenue reported,From Sep 2024,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.com/founders/yihui/teatealand/
+Yihui,yihui_indie,MkBoard,ended,Open-sourced,Free,,2026-11,$0,required to run,Nov 2026,official,https://github.com/yihui-dev/mkboard.app/releases,https://bizgut.com/founders/yihui/mkboard/
+Yihui,yihui_indie,NuxtBase (Yihui's starter kit),ended,Historical,One-time,,,"CNY 8,000+","earnings reported, ~6 months",Feb 2025,founder,https://x.com/yihui_indie/status/1890949970704183618,https://bizgut.com/founders/yihui/nuxtbase/
+Yihui,yihui_indie,Bilibili demo-code sales,ended,Historical,One-time,,,"~CNY 2,000","earnings reported, ~6 months",Feb 2025,founder,https://x.com/yihui_indie/status/1890949970704183618,https://bizgut.com/founders/yihui/bilibili-demo-code/
+Yihui,yihui_indie,Side Hustle Directory (副业合集),ended,Historical,Unknown,2023-11,,"CNY 90,000",revenue reported,From Nov 2023,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.com/founders/yihui/side-hustle-directory/
+Yihui,yihui_indie,Xiaohong Travel Planner (小红旅计),ended,Ended,Subscription,2024-05,2024-09,CNY 600+,revenue reported,May–Sep 2024,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.com/founders/yihui/xiaohong-lvji/
+Yihui,yihui_indie,CryptoInsights (crypto alert tool),ended,Closed,Unknown,2023-10,2023-11,CNY 250,revenue reported,Oct–Nov 2023,founder,https://gamma.app/docs/-lt02y7o3aen72v3,https://bizgut.com/founders/yihui/cryptoinsights/
+AJ,ajlkn,Carrd,active,Active,Subscription,2016-03,,$1.2M,ARR,Feb 2022,founder,https://saasclub.io/podcast/carrd-aj-306/,https://bizgut.com/founders/ajlkn/carrd/
+AJ,ajlkn,Pixelarity,active,Active,One-time,,,$19,/3 months,Nov 2026,official,https://pixelarity.com/signup,https://bizgut.com/founders/ajlkn/pixelarity/
+Chunxiang,chunxiangai,Laper,active,Active,Subscription,2025-12,,$48.9K,MRR,Nov 2026,verified,https://trustmrr.com/startup/laper,https://bizgut.com/founders/chunxiang/laper/
+Chunxiang,chunxiangai,纯想全栈 course and VibeCoding bootcamp,active,Active,Course,,,"¥3,280",full course,Nov 2026,official,https://chunxiang.space/purchase,https://bizgut.com/founders/chunxiang/chunxiang-course/
+Chunxiang,chunxiangai,Bellybook (胃之书),active,Active,Subscription,2024-04,,~$12K,per month,Sep 2024,third-party,https://mp.weixin.qq.com/s/u_HyO5oQEULxfughnddDVQ,https://bizgut.com/founders/chunxiang/bellybook/
+Chunxiang,chunxiangai,Project consulting membership (项目顾问会员),active,Active,Services,,,"¥49,800",6 months,Nov 2026,official,https://chunxiang.space/purchase,https://bizgut.com/founders/chunxiang/project-consulting/
+Chunxiang,chunxiangai,PocketFans (口袋粉丝),active,Active,Mixed,2025-07,,28,membership,Jul 2025,founder,https://x.com/chunxiangai/status/1941834495327690871,https://bizgut.com/founders/chunxiang/pocketfans/
+Chunxiang,chunxiangai,Zinner (阿奇),active,Active,Subscription,2026-11,,,,,,,https://bizgut.com/founders/chunxiang/zinner/
+Chunxiang,chunxiangai,Cromma (可爱信),active,Active,Credits,,,,,,,,https://bizgut.com/founders/chunxiang/cromma/
+Chunxiang,chunxiangai,CrommaCode,active,Active,Sponsorship,2026-11,,,,,,,https://bizgut.com/founders/chunxiang/crommacode/
+Chunxiang,chunxiangai,Stranger Alarm (陌生人闹钟),unclear,Unconfirmed,Subscription,2024-10,,"5,000",sign-ups in 4 days,Oct 2024,third-party,https://mp.weixin.qq.com/s/-0QVKl4zGWOxkbYtB1tkmA,https://bizgut.com/founders/chunxiang/stranger-alarm/
+Nevo David,wickedguro,Postiz,active,Active,Subscription,2024,,$491K,MRR,Nov 2026,verified,https://trustmrr.com/startup/postiz,https://bizgut.com/founders/nevo-david/postiz/
+Nevo David,wickedguro,agent-media,active,Active,Subscription,2026-03,,"$2,577",in Aug 2026 (his post),Aug 2026,founder,https://x.com/wickedguro/status/2094423044853010744,https://bizgut.com/founders/nevo-david/agent-media/
+Nevo David,wickedguro,GrowChief,unclear,Unconfirmed,Subscription,2025-08,,$50,/mo per account,Oct 2025,official,https://web.archive.org/web/20251020094507/https://growchief.com/,https://bizgut.com/founders/nevo-david/growchief/
+Nevo David,wickedguro,Clickvote,unclear,Unconfirmed,Subscription,2023-07,,$50,/mo plan,Oct 2023,official,https://web.archive.org/web/20231022163723/https://clickvote.dev/pricing,https://bizgut.com/founders/nevo-david/clickvote/
+Nevo David,wickedguro,Linvo,ended,Closed March 2023 (he also says he sold it cheaply),Mixed,2021,2023-03,$5K,"/month, his recollection",2021,founder,https://x.com/wickedguro/status/2112240445187031273,https://bizgut.com/founders/nevo-david/linvo/
+Nevo David,wickedguro,Open-source growth consultancy,ended,Ended,Services,,,$4K,/month per client,c. 2024,founder,https://x.com/wickedguro/status/2067932365545165183,https://bizgut.com/founders/nevo-david/open-source-consultancy/
+Rohan Gilkes,rohangilkes,Maids in Black (MaidsnBlack),active,Active,Services,2011-11,,$95K,last 30 days,Nov 2026,verified,https://trustmrr.com/startup/maidsnblack,https://bizgut.com/founders/rohan-gilkes/maids-in-black/
+Rohan Gilkes,rohangilkes,ConvertLabs,active,Active,Subscription,2018-04,,$27.4K,MRR,Nov 2026,verified,https://trustmrr.com/startup/convertlabs,https://bizgut.com/founders/rohan-gilkes/convertlabs/
+Rohan Gilkes,rohangilkes,"Courses, bootcamp and community (OverThink)",active,Active,Mixed,2014-08,,$1.9K,last 30 days,Nov 2026,verified,https://trustmrr.com/founder/rohangilkes,https://bizgut.com/founders/rohan-gilkes/home-service-courses/
+Rohan Gilkes,rohangilkes,Groove Hiring,active,Active,Subscription,2016-05,,$29,MRR,Nov 2026,verified,https://trustmrr.com/startup/groove-hiring,https://bizgut.com/founders/rohan-gilkes/groove-hiring/
+Rohan Gilkes,rohangilkes,Mopp (Mopp Hires),active,Active,Subscription,2025-10,,$323,MRR,Nov 2026,verified,https://trustmrr.com/startup/mopp-hires,https://bizgut.com/founders/rohan-gilkes/mopp/
+Rohan Gilkes,rohangilkes,Jada (Jadaworks),active,Active,Subscription,,,$19,/mo entry,Nov 2026,official,https://jadaworks.com/,https://bizgut.com/founders/rohan-gilkes/jada/
+Rohan Gilkes,rohangilkes,The League,active,Active,Subscription,2025-10,,$49,MRR,Nov 2026,verified,https://trustmrr.com/startup/the-league,https://bizgut.com/founders/rohan-gilkes/the-league/
+Rohan Gilkes,rohangilkes,Launch27,sold,Sold,Subscription,2013-12,2019,~$2M,a year at the 2019 sale,Aug 2021,founder,https://www.reddit.com/r/SaaS/comments/owjc4m/,https://bizgut.com/founders/rohan-gilkes/launch27/
+Rohan Gilkes,rohangilkes,Wet Shave Club,sold,Sold,Subscription,2014-04,,$350K,first-year revenue,Apr 2015,founder,https://www.reddit.com/r/Entrepreneur/comments/30yo9d/,https://bizgut.com/founders/rohan-gilkes/wet-shave-club/
+Rohan Gilkes,rohangilkes,Groove Jar,sold,Sold,Subscription,2015,,$12K,exit (filed under 2016),Oct 2025,founder,https://www.reddit.com/r/buildinpublic/comments/1oje0u8/,https://bizgut.com/founders/rohan-gilkes/groove-jar/
+Rohan Gilkes,rohangilkes,Ava (Ava Chats LLC),unclear,Unconfirmed,Subscription,2025-01,,$5.3K,all-time,Nov 2026,verified,https://trustmrr.com/startup/avachats-llc,https://bizgut.com/founders/rohan-gilkes/ava-chats/
+Rohan Gilkes,rohangilkes,Innclusive,ended,Failed (per Gilkes); domain parked,Unknown,,,$120K,"in his list, type unstated",Oct 2025,founder,https://www.reddit.com/r/buildinpublic/comments/1oje0u8/,https://bizgut.com/founders/rohan-gilkes/innclusive/
+Rohan Gilkes,rohangilkes,TripLaunch,ended,Developer disappeared (per Gilkes); site down,Mixed,,,$57K,ARR,Oct 2025,founder,https://www.reddit.com/r/buildinpublic/comments/1oje0u8/,https://bizgut.com/founders/rohan-gilkes/triplaunch/
+Eric Smith,ericsmith1302,AutoShorts.ai,active,Active,Subscription,2024-02,,$93.6K,MRR,Nov 2025,official,https://profile.stripe.com/@autoshortsai/m/i70Q3RiR,https://bizgut.com/founders/eric-smith/autoshorts/
+Eric Smith,ericsmith1302,NicheScraper,active,Active,Subscription,2018,,$11K,MRR in his X bio,Nov 2026,founder,https://x.com/ericsmith1302,https://bizgut.com/founders/eric-smith/nichescraper/
+Eric Smith,ericsmith1302,CopyGenius,active,Active,Subscription,,,$9K,MRR in his X bio,Nov 2026,founder,https://x.com/ericsmith1302,https://bizgut.com/founders/eric-smith/copygenius/
+Eric Smith,ericsmith1302,Project X (codename),active,Active,Mixed,2026-02,,$10.2K,MRR,May 2026,founder,https://x.com/ericsmith1302/status/2054971856227070329,https://bizgut.com/founders/eric-smith/project-x/
+Eric Smith,ericsmith1302,Unnamed TrustMRR listing,unclear,Undisclosed,Subscription,2024-01,,$93.6K,MRR,Nov 2026,verified,https://trustmrr.com/startup/unnamed-company-49,https://bizgut.com/founders/eric-smith/trustmrr-unnamed-listing/
+Eric Smith,ericsmith1302,"Dropshipping store (2018, unnamed)",unclear,Unconfirmed,Unknown,2018,,,,,,,https://bizgut.com/founders/eric-smith/dropshipping-store/
+Eric Smith,ericsmith1302,Project Y (codename),unclear,Unconfirmed,Subscription,2026-08,,$48,MRR,Aug 2026,founder,https://x.com/ericsmith1302/status/2091943182326010121,https://bizgut.com/founders/eric-smith/project-y/
+Eric Smith,ericsmith1302,AdIntelligence,ended,Shut down,Subscription,,,$3K,MRR at its peak,Undated,founder,https://x.com/ericsmith1302/status/1816828808260882548,https://bizgut.com/founders/eric-smith/adintelligence/
+Eric Smith,ericsmith1302,"E-commerce video SaaS (2020, unnamed)",ended,Revenue ended,Subscription,2020,,$66.17,peak MRR,Oct 2020,founder,https://x.com/ericsmith1302/status/1834741076868977064,https://bizgut.com/founders/eric-smith/ecommerce-video-saas-2020/
+Eric Smith,ericsmith1302,Sensei Coding,ended,"Failed, by his account",Services,,,,,,,,https://bizgut.com/founders/eric-smith/sensei-coding/

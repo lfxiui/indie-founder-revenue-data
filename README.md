@@ -1,17 +1,29 @@
 # Indie founder revenue data
 
-Every business and every revenue figure from [BizGut](https://bizgut.usefulmint.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
+Every business and every revenue figure from [BizGut](https://bizgut.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
 
-**6 founders, 83 businesses, 267 figures.** Last updated 2026-11-25.
+**18 founders, 237 businesses, 597 figures.** Last updated 2026-12-01.
 
-- [Chunxiang](https://bizgut.usefulmint.com/founders/chunxiang/) ([@chunxiangai](https://x.com/chunxiangai))
-- [Damon Chen](https://bizgut.usefulmint.com/founders/damon-chen/) ([@damonchen](https://x.com/damonchen))
-- [Daniel Nguyen](https://bizgut.usefulmint.com/founders/daniel-nguyen/) ([@daniel_nguyenx](https://x.com/daniel_nguyenx))
-- [Marc Lou](https://bizgut.usefulmint.com/founders/marc-lou/) ([@marclou](https://x.com/marclou))
-- [Pieter Levels](https://bizgut.usefulmint.com/founders/pieter-levels/) ([@levelsio](https://x.com/levelsio))
-- [Yihui](https://bizgut.usefulmint.com/founders/yihui/) ([@yihui_indie](https://x.com/yihui_indie))
+- [AJ](https://bizgut.com/founders/ajlkn/) ([@ajlkn](https://x.com/ajlkn))
+- [Arvid Kahl](https://bizgut.com/founders/arvid-kahl/) ([@arvidkahl](https://x.com/arvidkahl))
+- [Chunxiang](https://bizgut.com/founders/chunxiang/) ([@chunxiangai](https://x.com/chunxiangai))
+- [Damon Chen](https://bizgut.com/founders/damon-chen/) ([@damonchen](https://x.com/damonchen))
+- [Daniel Nguyen](https://bizgut.com/founders/daniel-nguyen/) ([@daniel_nguyenx](https://x.com/daniel_nguyenx))
+- [Danny Postma](https://bizgut.com/founders/danny-postma/) ([@dannypostma](https://x.com/dannypostma))
+- [Eric Smith](https://bizgut.com/founders/eric-smith/) ([@ericsmith1302](https://x.com/ericsmith1302))
+- [Jon Yongfook](https://bizgut.com/founders/jon-yongfook/) ([@yongfook](https://x.com/yongfook))
+- [Josh Pigford](https://bizgut.com/founders/josh-pigford/) ([@Shpigford](https://x.com/Shpigford))
+- [Kitze](https://bizgut.com/founders/kitze/) ([@thekitze](https://x.com/thekitze))
+- [Marc Lou](https://bizgut.com/founders/marc-lou/) ([@marclou](https://x.com/marclou))
+- [Nevo David](https://bizgut.com/founders/nevo-david/) ([@wickedguro](https://x.com/wickedguro))
+- [Pieter Levels](https://bizgut.com/founders/pieter-levels/) ([@levelsio](https://x.com/levelsio))
+- [Rohan Gilkes](https://bizgut.com/founders/rohan-gilkes/) ([@rohangilkes](https://x.com/rohangilkes))
+- [Thibault (Tibo) Louis-Lucas](https://bizgut.com/founders/tibo/) ([@tibo_maker](https://x.com/tibo_maker))
+- [Tony Dinh](https://bizgut.com/founders/tony-dinh/) ([@tdinh_me](https://x.com/tdinh_me))
+- [TualatriX](https://bizgut.com/founders/tualatrix/) ([@tualatrix](https://x.com/tualatrix))
+- [Yihui](https://bizgut.com/founders/yihui/) ([@yihui_indie](https://x.com/yihui_indie))
 
-Browse the same data as a table: https://bizgut.usefulmint.com/data/
+Browse the same data as a table: https://bizgut.com/data/
 
 ## Files
 
@@ -55,7 +67,7 @@ Values are kept exactly as the source states them (currency, `K`/`M`, ranges, "a
 | `estimate` | Our calculation from the cited figures |
 | `our-read` | Our interpretation of the evidence, not a measured outcome |
 
-How records are researched: https://bizgut.usefulmint.com/method/
+How records are researched: https://bizgut.com/method/
 
 ## License and credit
 
@@ -63,8 +75,8 @@ How records are researched: https://bizgut.usefulmint.com/method/
 
 ## Corrections
 
-If a figure, date or attribution is wrong, open an issue or email support@usefulmint.com with the public source. The data here is regenerated from BizGut's records, so corrections are made there first.
+If a figure, date or attribution is wrong, open an issue or email support@bizgut.com with the public source. The data here is regenerated from BizGut's records, so corrections are made there first.
 
 ## 中文说明
 
-BizGut 独立开发者档案里的全部业务和收入数字，整理成两个 CSV 文件。每个数字都保留时间段、证据等级和公开来源链接。按 CC BY 4.0 免费使用，请注明 BizGut 并链接到对应页面。中文版网页：https://bizgut.usefulmint.com/zh-hans/data/
+BizGut 独立开发者档案里的全部业务和收入数字，整理成两个 CSV 文件。每个数字都保留时间段、证据等级和公开来源链接。按 CC BY 4.0 免费使用，请注明 BizGut 并链接到对应页面。中文版网页：https://bizgut.com/zh-hans/data/
