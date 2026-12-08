@@ -2,7 +2,7 @@
 
 Every business and every revenue figure from [BizGut](https://bizgut.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
 
-**46 founders, 468 businesses, 1307 figures.** Last updated 2026-12-07.
+**50 founders, 494 businesses, 1406 figures.** Last updated 2026-12-08.
 
 - [Abhilash Mekala](https://bizgut.com/founders/abhilash-mekala/) ([@abhilashreddi](https://x.com/abhilashreddi))
 - [Adam Wathan](https://bizgut.com/founders/adam-wathan/) ([@adamwathan](https://x.com/adamwathan))
@@ -13,6 +13,7 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Blake Ryan](https://bizgut.com/founders/blake-ryan/) ([@blakefakhoury](https://x.com/blakefakhoury))
 - [Christina Willner](https://bizgut.com/founders/christina-willner/) ([@christinawyvern](https://x.com/christinawyvern))
 - [Chunxiang](https://bizgut.com/founders/chunxiang/) ([@chunxiangai](https://x.com/chunxiangai))
+- [Cory Zue](https://bizgut.com/founders/cory-zue/) ([@czue](https://x.com/czue))
 - [Courtland Allen](https://bizgut.com/founders/courtland-allen/) ([@csallen](https://x.com/csallen))
 - [Dagobert Renouf](https://bizgut.com/founders/dagobert-renouf/) ([@dagorenouf](https://x.com/dagorenouf))
 - [Damon Chen](https://bizgut.com/founders/damon-chen/) ([@damonchen](https://x.com/damonchen))
@@ -20,6 +21,7 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Daniel Vassallo](https://bizgut.com/founders/daniel-vassallo/) ([@dvassallo](https://x.com/dvassallo))
 - [Danny Postma](https://bizgut.com/founders/danny-postma/) ([@dannypostma](https://x.com/dannypostma))
 - [Eric Smith](https://bizgut.com/founders/eric-smith/) ([@ericsmith1302](https://x.com/ericsmith1302))
+- [Grzegorz Róg](https://bizgut.com/founders/grzegorz-rog/) ([@greg_rog](https://x.com/greg_rog))
 - [Hassan El Mghari](https://bizgut.com/founders/hassan-el-mghari/) ([@nutlope](https://x.com/nutlope))
 - [Ismail Ghallou](https://bizgut.com/founders/ismail-ghallou/) ([@smakosh](https://x.com/smakosh))
 - [Jack Friks](https://bizgut.com/founders/jack-friks/) ([@jackfriks](https://x.com/jackfriks))
@@ -30,10 +32,12 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Justin Welsh](https://bizgut.com/founders/justin-welsh/) ([@thejustinwelsh](https://x.com/thejustinwelsh))
 - [Kitze](https://bizgut.com/founders/kitze/) ([@thekitze](https://x.com/thekitze))
 - [Laurent Vincent](https://bizgut.com/founders/laurent-vincent/) ([@laurent_vinc](https://x.com/laurent_vinc))
+- [Liu Xiaopai](https://bizgut.com/founders/liu-xiaopai/) ([@bourneliu66](https://x.com/bourneliu66))
 - [Lucas Martinic](https://bizgut.com/founders/lucas-martinic/) ([@lucas_martinic](https://x.com/lucas_martinic))
 - [Marc Köhlbrugge](https://bizgut.com/founders/marc-kohlbrugge/) ([@marckohlbrugge](https://x.com/marckohlbrugge))
 - [Marc Lou](https://bizgut.com/founders/marc-lou/) ([@marclou](https://x.com/marclou))
 - [Michael Lynch](https://bizgut.com/founders/michael-lynch/) ([@undefined](https://x.com/undefined))
+- [Michelle Schroeder-Gardner](https://bizgut.com/founders/michelle-schroeder-gardner/) ([@SenseofCents](https://x.com/SenseofCents))
 - [Nathan Barry](https://bizgut.com/founders/nathan-barry/) ([@nathanbarry](https://x.com/nathanbarry))
 - [Nevo David](https://bizgut.com/founders/nevo-david/) ([@wickedguro](https://x.com/wickedguro))
 - [Pat Walls](https://bizgut.com/founders/pat-walls/) ([@thepatwalls](https://x.com/thepatwalls))
