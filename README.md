@@ -2,7 +2,7 @@
 
 Every business and every revenue figure from [BizGut](https://bizgut.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
 
-**50 founders, 494 businesses, 1406 figures.** Last updated 2026-12-08.
+**54 founders, 528 businesses, 1501 figures.** Last updated 2026-12-08.
 
 - [Abhilash Mekala](https://bizgut.com/founders/abhilash-mekala/) ([@abhilashreddi](https://x.com/abhilashreddi))
 - [Adam Wathan](https://bizgut.com/founders/adam-wathan/) ([@adamwathan](https://x.com/adamwathan))
@@ -11,7 +11,10 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Arvid Kahl](https://bizgut.com/founders/arvid-kahl/) ([@arvidkahl](https://x.com/arvidkahl))
 - [Ben Senescu](https://bizgut.com/founders/ben-senescu/) ([@bensenescu](https://x.com/bensenescu))
 - [Blake Ryan](https://bizgut.com/founders/blake-ryan/) ([@blakefakhoury](https://x.com/blakefakhoury))
+- [Caleb Porzio](https://bizgut.com/founders/caleb-porzio/) ([@calebporzio](https://x.com/calebporzio))
+- [Christian Selig](https://bizgut.com/founders/christian-selig/) ([@ChristianSelig](https://x.com/ChristianSelig))
 - [Christina Willner](https://bizgut.com/founders/christina-willner/) ([@christinawyvern](https://x.com/christinawyvern))
+- [Christopher Gimmer](https://bizgut.com/founders/christopher-gimmer/) ([@cgimmer](https://x.com/cgimmer))
 - [Chunxiang](https://bizgut.com/founders/chunxiang/) ([@chunxiangai](https://x.com/chunxiangai))
 - [Cory Zue](https://bizgut.com/founders/cory-zue/) ([@czue](https://x.com/czue))
 - [Courtland Allen](https://bizgut.com/founders/courtland-allen/) ([@csallen](https://x.com/csallen))
@@ -41,6 +44,7 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Nathan Barry](https://bizgut.com/founders/nathan-barry/) ([@nathanbarry](https://x.com/nathanbarry))
 - [Nevo David](https://bizgut.com/founders/nevo-david/) ([@wickedguro](https://x.com/wickedguro))
 - [Pat Walls](https://bizgut.com/founders/pat-walls/) ([@thepatwalls](https://x.com/thepatwalls))
+- [Patrick McKenzie](https://bizgut.com/founders/patrick-mckenzie/) ([@patio11](https://x.com/patio11))
 - [Pieter Levels](https://bizgut.com/founders/pieter-levels/) ([@levelsio](https://x.com/levelsio))
 - [Priyam Raj](https://bizgut.com/founders/priyam-raj/) ([@priymrj](https://x.com/priymrj))
 - [Rob Walling](https://bizgut.com/founders/rob-walling/) ([@robwalling](https://x.com/robwalling))
