@@ -2,7 +2,7 @@
 
 Every business and every revenue figure from [BizGut](https://bizgut.com/)'s indie founder records, as two CSV files. Each figure keeps its period, an evidence grade and a link to its public source.
 
-**54 founders, 528 businesses, 1501 figures.** Last updated 2026-12-08.
+**58 founders, 566 businesses, 1583 figures.** Last updated 2026-12-09.
 
 - [Abhilash Mekala](https://bizgut.com/founders/abhilash-mekala/) ([@abhilashreddi](https://x.com/abhilashreddi))
 - [Adam Wathan](https://bizgut.com/founders/adam-wathan/) ([@adamwathan](https://x.com/adamwathan))
@@ -23,7 +23,9 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Daniel Nguyen](https://bizgut.com/founders/daniel-nguyen/) ([@daniel_nguyenx](https://x.com/daniel_nguyenx))
 - [Daniel Vassallo](https://bizgut.com/founders/daniel-vassallo/) ([@dvassallo](https://x.com/dvassallo))
 - [Danny Postma](https://bizgut.com/founders/danny-postma/) ([@dannypostma](https://x.com/dannypostma))
+- [Derrick Reimer](https://bizgut.com/founders/derrick-reimer/) ([@derrickreimer](https://x.com/derrickreimer))
 - [Eric Smith](https://bizgut.com/founders/eric-smith/) ([@ericsmith1302](https://x.com/ericsmith1302))
+- [Gergely Orosz](https://bizgut.com/founders/gergely-orosz/) ([@GergelyOrosz](https://x.com/GergelyOrosz))
 - [Grzegorz Róg](https://bizgut.com/founders/grzegorz-rog/) ([@greg_rog](https://x.com/greg_rog))
 - [Hassan El Mghari](https://bizgut.com/founders/hassan-el-mghari/) ([@nutlope](https://x.com/nutlope))
 - [Ismail Ghallou](https://bizgut.com/founders/ismail-ghallou/) ([@smakosh](https://x.com/smakosh))
@@ -32,6 +34,7 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [John Rush](https://bizgut.com/founders/john-rush/) ([@johnrush](https://x.com/johnrush))
 - [Jon Yongfook](https://bizgut.com/founders/jon-yongfook/) ([@yongfook](https://x.com/yongfook))
 - [Josh Pigford](https://bizgut.com/founders/josh-pigford/) ([@Shpigford](https://x.com/Shpigford))
+- [Justin Jackson](https://bizgut.com/founders/justin-jackson/) ([@mijustin](https://x.com/mijustin))
 - [Justin Welsh](https://bizgut.com/founders/justin-welsh/) ([@thejustinwelsh](https://x.com/thejustinwelsh))
 - [Kitze](https://bizgut.com/founders/kitze/) ([@thekitze](https://x.com/thekitze))
 - [Laurent Vincent](https://bizgut.com/founders/laurent-vincent/) ([@laurent_vinc](https://x.com/laurent_vinc))
@@ -58,6 +61,7 @@ Every business and every revenue figure from [BizGut](https://bizgut.com/)'s ind
 - [Vijay C. Jacob](https://bizgut.com/founders/vijay-c-jacob/) ([@vc_jacob](https://x.com/vc_jacob))
 - [Yasser Elsaid](https://bizgut.com/founders/yasser-elsaid/) ([@yasser_elsaid_](https://x.com/yasser_elsaid_))
 - [Yihui](https://bizgut.com/founders/yihui/) ([@yihui_indie](https://x.com/yihui_indie))
+- [Zhou Yanliang](https://bizgut.com/founders/zhou-yanliang/) ([@undefined](https://x.com/undefined))
 
 Browse the same data as a table: https://bizgut.com/data/
 
